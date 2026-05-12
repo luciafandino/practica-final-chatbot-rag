@@ -1,0 +1,16 @@
+# created by virtualenv automatically
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+datos/faiss_index/
+
+# IDE
+.idea/
